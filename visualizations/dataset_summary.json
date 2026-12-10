@@ -1,0 +1,52 @@
+{
+  "total_images": 2500,
+  "total_annotations": 6598,
+  "total_classes": 1,
+  "annotated_images": 1900,
+  "annotation_coverage": 0.76,
+  "image_resolution_histogram": {
+    "320x320": 2500
+  },
+  "resolution_details": [
+    {
+      "resolution": "320x320",
+      "count": 2500
+    }
+  ],
+  "splits_breakdown": {
+    "training": {
+      "images": 1500,
+      "annotations": 5291,
+      "annotated_images": 1500,
+      "annotation_coverage": 1.0,
+      "classes": {
+        "crack": 5291
+      },
+      "image_resolution_histogram": {
+        "320x320": 1500
+      }
+    },
+    "validation": {
+      "images": 400,
+      "annotations": 1307,
+      "annotated_images": 400,
+      "annotation_coverage": 1.0,
+      "classes": {
+        "crack": 1307
+      },
+      "image_resolution_histogram": {
+        "320x320": 400
+      }
+    },
+    "testing": {
+      "images": 600,
+      "annotations": 0,
+      "annotated_images": 0,
+      "annotation_coverage": 0.0,
+      "classes": {},
+      "image_resolution_histogram": {
+        "320x320": 600
+      }
+    }
+  }
+}
