@@ -186,6 +186,52 @@
       }
     }
   },
+  "image_overlap": {
+    "n_unique_images": 362,
+    "rule": "Copies, resized copies and crops of an image in another LRDDB package count once, in the package that holds the original.",
+    "audit_date": "2026-12-10",
+    "counted_elsewhere": [
+      {
+        "dataset": "crack500-segmentation",
+        "n_images": 657,
+        "relation": "crops",
+        "detail": "Regions of Crack500 photos, downscaled."
+      },
+      {
+        "dataset": "crackls315-segmentation",
+        "n_images": 187,
+        "relation": "crops",
+        "detail": "Crops of CrackLS315 images."
+      },
+      {
+        "dataset": "cracksc-segmentation",
+        "n_images": 277,
+        "relation": "crops",
+        "detail": "Crops of CrackSC images."
+      },
+      {
+        "dataset": "cracktree260-segmentation",
+        "n_images": 308,
+        "relation": "crops",
+        "detail": "Crops of CrackTree260 images."
+      },
+      {
+        "dataset": "crkwh100-segmentation",
+        "n_images": 132,
+        "relation": "crops",
+        "detail": "Crops of CRKWH100 images."
+      },
+      {
+        "dataset": "crackseg9k-segmentation",
+        "n_images": 577,
+        "relation": "crops",
+        "detail": "Crops of DeepCrack photos that CrackSeg9k holds whole."
+      }
+    ],
+    "duplicate_files": 0,
+    "reused_by": [],
+    "note": "The ShadowCrack-derived images (247) were not checked against a source and are counted here."
+  },
   "geographic_coverage": {
     "countries": [
       {
