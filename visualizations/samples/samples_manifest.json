@@ -2,7 +2,7 @@
   "samples": [
     {
       "file": "sample_01_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/UDTIRI-Crack/source/UDTIRI-Crack/UDTIRI-Crack Detection/train/image\\1_079.png",
+      "source": "1_079.png",
       "classes": [
         "crack"
       ],
@@ -27,7 +27,7 @@
     },
     {
       "file": "sample_02_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/UDTIRI-Crack/source/UDTIRI-Crack/UDTIRI-Crack Detection/train/image\\3_080.png",
+      "source": "3_080.png",
       "classes": [
         "crack"
       ],
@@ -52,7 +52,7 @@
     },
     {
       "file": "sample_03_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/UDTIRI-Crack/source/UDTIRI-Crack/UDTIRI-Crack Detection/val/image\\5_019.png",
+      "source": "5_019.png",
       "classes": [
         "crack"
       ],
@@ -77,7 +77,7 @@
     },
     {
       "file": "sample_04_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/UDTIRI-Crack/source/UDTIRI-Crack/UDTIRI-Crack Detection/val/image\\5_011.png",
+      "source": "5_011.png",
       "classes": [
         "crack"
       ],
@@ -102,7 +102,7 @@
     },
     {
       "file": "sample_05_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/UDTIRI-Crack/source/UDTIRI-Crack/UDTIRI-Crack Detection/train/image\\6_125.png",
+      "source": "6_125.png",
       "classes": [
         "crack"
       ],
@@ -127,7 +127,7 @@
     },
     {
       "file": "sample_06_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/UDTIRI-Crack/source/UDTIRI-Crack/UDTIRI-Crack Detection/val/image\\6_060.png",
+      "source": "6_060.png",
       "classes": [
         "crack"
       ],
@@ -152,7 +152,7 @@
     },
     {
       "file": "sample_07_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/UDTIRI-Crack/source/UDTIRI-Crack/UDTIRI-Crack Detection/train/image\\6_138.png",
+      "source": "6_138.png",
       "classes": [
         "crack"
       ],
@@ -177,7 +177,7 @@
     },
     {
       "file": "sample_08_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/UDTIRI-Crack/source/UDTIRI-Crack/UDTIRI-Crack Detection/train/image\\6_168.png",
+      "source": "6_168.png",
       "classes": [
         "crack"
       ],
@@ -202,7 +202,7 @@
     },
     {
       "file": "sample_09_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/UDTIRI-Crack/source/UDTIRI-Crack/UDTIRI-Crack Detection/train/image\\7_041.png",
+      "source": "7_041.png",
       "classes": [
         "crack"
       ],
@@ -227,7 +227,7 @@
     },
     {
       "file": "sample_10_c1_crack.png",
-      "source": "D:/PhD/Datasets/segmentation/UDTIRI-Crack/source/UDTIRI-Crack/UDTIRI-Crack Detection/train/image\\7_072.png",
+      "source": "7_072.png",
       "classes": [
         "crack"
       ],
